@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+scipy
+librosa
+soundfile
+demucs==4.0.1
+python-multipart
+pyrnnoise
